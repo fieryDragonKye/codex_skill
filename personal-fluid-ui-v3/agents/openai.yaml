@@ -1,0 +1,6 @@
+interface:
+  display_name: "Personal Fluid UI 3.0 · 空间琉璃"
+  short_description: "用空间构图、多色环境光与自然交互设计并评审通透的个人网页界面"
+  default_prompt: "使用 $personal-fluid-ui-v3 根据页面用途设计空间、琉璃材质与自然动效，保留业务语义，并通过实际渲染检查体验。"
+policy:
+  allow_implicit_invocation: false
